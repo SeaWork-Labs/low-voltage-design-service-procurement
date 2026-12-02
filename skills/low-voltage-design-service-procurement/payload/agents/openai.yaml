@@ -1,0 +1,20 @@
+version: "3.1.1"
+display_name: "弱电系统设计服务采购商机"
+display_name_en: "Low-Voltage Systems Design Procurement Assistant"
+short_description: "查询弱电系统设计服务采购线索并依据公告整理商机"
+description: "查询弱电、建筑智能化及安防等系统设计服务采购意向和招标公告，区分独立设计采购与工程包内服务，并保留原文依据。"
+default_prompt: "使用 $low-voltage-design-service-procurement 查询弱电系统设计服务采购商机，默认近30天第1页，并区分独立设计采购与工程包内服务。"
+examples_zh:
+  - "查询近30天全国弱电系统设计服务采购意向和招标公告，先展示第1页并附原文链接。"
+  - "核验这份建筑智能化设计采购公告，整理已披露的范围、成果、节点、费用口径和资格；未披露项按原文标注。"
+  - "分析某地区近6个月安防与综合布线设计服务采购样本，区分独立设计和工程包内服务，并说明范围限制。"
+examples_en:
+  - "Find nationwide procurement intentions and tender notices for low-voltage systems design services from the past 30 days, starting with page one and citing sources."
+  - "Review this building-systems design procurement notice and summarize its disclosed scope, deliverables, milestones, fee basis, and qualifications."
+  - "Analyze a regional six-month sample of security and structured-cabling design procurement, distinguishing standalone services from bundled works and stating limits."
+interface:
+  display_name: "弱电系统设计服务采购商机"
+  short_description: "查询弱电系统设计服务采购线索并依据公告整理商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $low-voltage-design-service-procurement 查询弱电系统设计服务采购商机，默认近30天第1页，并区分独立设计采购与工程包内服务。"
